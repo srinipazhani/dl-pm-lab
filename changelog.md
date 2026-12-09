@@ -9,3 +9,7 @@
 ## [W0.1] Workspace and rules
 
 - Project rules, pinned requirements, README; data and models kept out of git.
+
+## [N1.1] Get and profile the photos
+
+- Photo counts, classes, class balance and a sample grid.

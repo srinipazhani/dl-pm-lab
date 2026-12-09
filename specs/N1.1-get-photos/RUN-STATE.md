@@ -1,3 +1,6 @@
-# RUN-STATE
+# N1.1 run state
 
-status: spec
+**Now:** green
+
+## History
+- 2026-12-09: node_converge PASS; rows green with proofs.
