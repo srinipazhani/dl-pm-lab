@@ -10,3 +10,12 @@
 **Why:** Start with baseline_first so we know where to start and can decide next steps accordingly.
 **Strongest argument against:** (from the minority view in class)
 **Reopen if:** (agreed in class)
+
+## D-1: How do we keep the test score honest while we build?
+
+**Date:** 2026-12-09 · **Decided by:** owner with the class (class vote 2026-12-09) · **Node:** D1.1
+
+**Decision:** options = validation_split | tune_on_test, choice = validation_split, validation_size = 10000
+**Why:** Hold out 10,000 validation photos from the 60,000 training set for model selection, tuning, and stress testing so the 10,000-photo test set stays untouched until N5.2.
+**Strongest argument against:** (from the minority view in class)
+**Reopen if:** (agreed in class)

@@ -13,3 +13,7 @@
 ## [N1.1] Get and profile the photos
 
 - Photo counts, classes, class balance and a sample grid.
+
+## [D1.1] How do we keep the test honest?
+
+- The use of the test set is decided with a rationale.
