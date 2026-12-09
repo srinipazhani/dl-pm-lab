@@ -17,3 +17,7 @@
 ## [D1.1] How do we keep the test honest?
 
 - The use of the test set is decided with a rationale.
+
+## [N2.1] Baselines: logistic regression and an ANN
+
+- Two baselines scored on validation photos, test set untouched.
