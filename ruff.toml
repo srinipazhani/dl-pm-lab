@@ -1,0 +1,13 @@
+line-length = 140
+src = ["src"]
+extend-exclude = [".venv", "harness", "faculty/tools/node_modules"]
+
+[lint]
+select = ["E", "F", "I"]
+
+[lint.isort]
+# Listed explicitly: the starter ships tests before the modules exist (L-4 in the ML lab).
+known-first-party = ["baselines", "case_study", "cnn", "common", "config", "data", "final", "harness_lib", "models", "node_done", "robustness", "threshold"]
+
+[lint.per-file-ignores]
+"tools/*" = ["E501"]

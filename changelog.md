@@ -1,0 +1,11 @@
+# Changelog
+
+<!-- One entry per node, tagged with the node id: the records gate looks for [<node>]. -->
+
+## [D0.1] What do we build first?
+
+- What to build first, photos per day and review capacity are decided with a rationale.
+
+## [W0.1] Workspace and rules
+
+- Project rules, pinned requirements, README; data and models kept out of git.

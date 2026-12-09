@@ -1,0 +1,60 @@
+# Product decisions: the PM and the class make these; the code reads them.
+# Each [Dn] table is one decision node in docs/graph/graph.md. A value of "TBD" means
+# the decision is still open: the scripts that depend on it stop, and the node's
+# test stays red, so node_start.py says NO-GO for every build node downstream.
+# Full reasoning for each one lives in docs/decisions.md under the same number.
+
+[D0]
+question = "What do we build first to auto-tag 10,000 seller photos a day?"
+options = "baseline_first | cnn_first | buy_vision_api | keep_humans_only"
+choice = "baseline_first"
+photos_per_day = 10000
+review_capacity_per_day = 3000
+rationale = "Start with baseline_first so we know where to start and can decide next steps accordingly."
+decided_by = "class vote 2026-12-07"
+
+[D1]
+question = "How do we keep the test score honest while we build?"
+options = "validation_split | tune_on_test"
+choice = "TBD"
+validation_size = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D2]
+question = "What bar must a model meet before it may auto-tag photos? Set it before seeing results."
+options = "error_on_auto_tagged (with max_error) | overall_accuracy"
+choice = "TBD"
+max_error = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D3]
+question = "Which model goes forward?"
+options = "cnn | ann | logistic"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D4]
+question = "Where do we set the confidence threshold for auto-tagging?"
+options = "choice = confidence_threshold, with threshold between 0 and 1"
+choice = "TBD"
+threshold = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D5]
+question = "The stress test on seller-style photos is in. What do we do?"
+options = "retrain_with_augmentation | ship_as_is | photo_guidelines_only | humans_review_all"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D6]
+question = "Do we launch, and what alert tells us it is breaking?"
+options = "launch_with_review_queue | full_auto | pilot_one_category | do_not_launch (with alert_review_share)"
+choice = "TBD"
+alert_review_share = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
